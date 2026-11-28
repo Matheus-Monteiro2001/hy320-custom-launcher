@@ -249,8 +249,8 @@ case "$HOME_NOW" in
       fi
       rollback_home || true
       if [ -n "$HOME_NOW" ]; then
-        echo "On Google TV this usually means com.google.android.tungsten.setupwraith also claims Home: add it to" >&2
-        echo "your debloat list (see README, Troubleshooting), apply the list, then run this script again." >&2
+        echo "On Google TV a setup activity may also claim Home. Keep system packages enabled and use" >&2
+        echo "firmware-specific guidance before changing Home behavior." >&2
       fi
       exit 1
     fi ;;

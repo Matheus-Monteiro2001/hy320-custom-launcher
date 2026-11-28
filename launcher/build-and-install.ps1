@@ -34,7 +34,7 @@ $ErrorActionPreference = 'Continue'
 $tvSdk = "$(@(& $py -I ..\tools\tv.py 'getprop ro.build.version.sdk' 2>$null) -join '')" -replace '[^0-9]', ''
 $ErrorActionPreference = 'Stop'
 if ($minSdk -and $tvSdk -and [int]$tvSdk -lt $minSdk) {
-    throw "this TV runs SDK $tvSdk and the launcher is built with minSdk $minSdk (app\build.gradle), so pm install would answer INSTALL_FAILED_OLDER_SDK. Nothing was built, pushed or disabled. The debloat half of the repo still applies to that set; the launcher half would need your own build with a lower minSdk (docs/TROUBLESHOOTING.md)."
+    throw "this TV runs SDK $tvSdk and the launcher is built with minSdk $minSdk (app\build.gradle), so pm install would answer INSTALL_FAILED_OLDER_SDK. Nothing was built, pushed or disabled. No launcher was installed. Supporting this older Android release requires lowering minSdk in the source and validating the modified build against that firmware (docs/TROUBLESHOOTING.md)."
 }
 
 # SKIP_BUILD=1 installs the APK already built (tools\docker-build.ps1 builds it in Docker, with no JDK here).
@@ -199,7 +199,7 @@ if ($homeNow -and $homeNow -notlike 'com.gathin.tvhome/*' -and $keepStockHome) {
 elseif ($homeNow -notlike 'com.gathin.tvhome/*') {
     $reason = if ($homeNow) { "Home resolves to '$homeNow', not to the new launcher" } else { 'the TV stopped answering while Home was being switched, so the outcome is unknown' }
     $restored = Undo-Handover
-    $hint = if ($homeNow) { ' On Google TV this usually means com.google.android.tungsten.setupwraith also claims Home: add it to your debloat list (see README, Troubleshooting), apply it, then run this script again.' } else { '' }
+    $hint = if ($homeNow) { ' On Google TV a setup activity may also claim Home. Keep system packages enabled and use firmware-specific guidance before changing Home behavior.' } else { '' }
     throw "$reason; $(if ($restored) { "$StockLauncher was re-enabled." } else { 'recovery is incomplete (see above).' })$hint"
 }
 else { Write-Host "Home now resolves to $homeNow" }

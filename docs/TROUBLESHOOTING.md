@@ -1,6 +1,8 @@
 # Solução de problemas
 
-## ADB não conecta
+## Connecting
+
+### ADB não conecta
 
 Confirme que computador e projetor estão na mesma rede, que a depuração ADB está habilitada, que `TV_HOST` corresponde ao endereço atual e que você autorizou a chave no projetor. Em algumas versões do Android, a depuração sem fio usa pareamento e uma porta temporária indicada na tela; siga o diálogo do próprio sistema. Não publique o IP nem a chave ADB.
 
