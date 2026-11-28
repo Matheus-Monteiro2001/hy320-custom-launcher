@@ -1,5 +1,13 @@
 # Estado de validação
 
+## Instalador independente v1.0.0 (verificação local)
+
+- Script shell analisado com `bash -n`.
+- Saída `--help` verificada.
+- Conteúdo embutido validado por `--verify`.
+- SHA-256 conferido contra `Releases/SHA256SUMS`.
+- O instalador não foi executado contra o projetor nesta publicação; nenhum teste de instalação ou operação do pacote foi realizado no aparelho.
+
 ## Confirmado nesta unidade
 
 - ADB informou Android 11 / SDK 30.
