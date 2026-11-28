@@ -1,0 +1,42 @@
+# Local Android/Gradle configuration and outputs
+local.properties
+**/.gradle/
+**/venv/
+**/__pycache__/
+*.py[cod]
+**/build/
+**/captures/
+.idea/
+*.iml
+
+# Private credentials and machine-local settings
+.env
+.env.*
+!.env.example
+**/adbkey
+**/adbkey.pub
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# Device captures, logs, backups, and generated packages
+*.apk
+*.apkm
+*.aab
+*.log
+*.trace
+*.hprof
+*.dump
+*.pcap
+*.bak
+*.backup
+shots/
+backup/
+backups/
+traces/
+bench-results/
+outputs/
+.DS_Store
+Thumbs.db

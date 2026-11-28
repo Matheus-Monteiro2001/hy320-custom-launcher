@@ -1,0 +1,42 @@
+{
+  "background_color": "#08090C",
+  "wallpaper": true,
+  "wallpaper_rotation_minutes": 2,
+  "wallpaper_dim": 40,
+  "dock_apps": [
+    "com.stremio.one",
+    "org.smarttube.stable",
+    "tv.pluto.android",
+    "com.amazon.amazonvideo.livingroom",
+    "org.videolan.vlc",
+    "org.xbmc.kodi",
+    "com.htc.htclauncherhighenglishd08"
+  ],
+  "fill_dock": false,
+  "dock_row": true,
+  "dock_glass": true,
+  "dock_opacity": 48,
+  "dock_even_padding": true,
+  "dock_title": false,
+  "columns": 6,
+  "rows_below_dock": 2,
+  "icon_only_buttons": true,
+  "icon_only_inputs": true,
+  "ambient_glow": false,
+  "reduced_motion": true,
+  "wallpaper_order": "sequential",
+  "library_apps": [
+    "com.htc.htclauncherhighenglishd08"
+  ],
+  "app_labels": [
+    "com.htc.htclauncherhighenglishd08=Launcher"
+  ],
+  "wallpaper_transition_ms": 1000,
+  "input_sources": [
+    "HW1=HDMI1",
+    "HW2=-",
+    "HW3=-",
+    "HW4=-"
+  ],
+  "input_action": "com.softwinner.awlivetv/.MainActivity"
+}
